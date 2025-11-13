@@ -12,10 +12,12 @@ Welcome to **React 19 Hooks Mastery** – a curated collection of examples and e
   Manage local component state effectively.
 
 - ✅ `useEffect`  
-  Handle side effects like data fetching, subscriptions, and more.
+  Handle side effects like data fetching, Handling with DOM, and more.
 
 - ✅ `useLayoutEffect`  
-  Like `useEffect`, but fires **synchronously** after all DOM mutations (used for measuring layout or DOM reads).
+  `useLayoutEffect` is a version of useEffect that fires before the browser repaints the screen.
+
+
 
 ### 🧬 State Management Patterns
 
@@ -31,13 +33,14 @@ Welcome to **React 19 Hooks Mastery** – a curated collection of examples and e
 ### 🚀 Performance Optimization
 
 - ✅ `useMemo`  
-  Memorize expensive function results to avoid re-computation.
+  Memorize expensive function results to avoid re-computation, or re-creation.
 
 - ✅ `useCallback`  
   Memorize function references to prevent unnecessary re-renders.
 
 - ✅ `useTransition`  
-  Improve UI responsiveness by deferring state updates (great for concurrent UI rendering).
+  `useTransition` is a React Hook that lets you render a part of the UI in the background.
+
 
 ### 🧰 DOM and Identifiers
 
